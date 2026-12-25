@@ -1,18 +1,48 @@
-# GitHub Repository Bootstrap
+# IndustrialPowerContinuityForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Industrial energy-resilience decision support for maintaining production during electricity restrictions through load visibility, energy prioritization, and operational continuity trade-offs.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Industrial facilities may face electricity restrictions, constrained supply, or other power limitations that force operators to make difficult choices about which loads and production activities to prioritize. Decisions may involve energy availability, production dependencies, operational costs, and continuity risks.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+IndustrialPowerContinuityForge is an exploratory product concept for making relevant load and energy context easier to understand and for helping operators compare production-continuity trade-offs before they approve operational changes.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Load and energy visibility:** organize relevant facility load and energy context for operational review.
+- **Energy prioritization:** help operators understand competing loads and production priorities under power constraints.
+- **Continuity scenarios:** explore possible operating scenarios and their cost, energy, and production trade-offs.
+- **Production dependency context:** relate energy constraints to affected production activities and continuity requirements.
+- **Operator-reviewed decisions:** present assumptions and trade-offs for accountable operators to review and approve.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that the capabilities are implemented or that energy savings, uptime, or production continuity have been validated.
+
+## Product boundaries still to validate
+
+The concept is industrial energy-resilience decision support. It is not a generic production-planning suite, industrial telemetry-ingestion platform, predictive-maintenance product, or energy-market trading system.
+
+A scenario or recommendation is not an authorized operational command. The product is not described as an autonomous controller and must not directly operate generators, batteries, electrical equipment, PLCs, or SCADA systems. Operational changes remain subject to facility procedures and accountable human approval.
+
+The initial facility type, buyer, data access, operational workflow, and decision-support boundary remain open for discovery.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Capability scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No optimization method, technology, provider, data model, integration, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not IndustrialPowerContinuityForge product functionality.
 
 ## Why this exists
 
